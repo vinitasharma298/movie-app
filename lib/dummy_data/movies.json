@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "title": "The Dark Knight",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "rating": 9.0,
+    "description": "When the menace known as the Joker emerges, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+    "duration": 152,
+    "genres": ["Action", "Crime", "Drama"]
+  },
+  {
+    "id": "2",
+    "title": "Inception",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
+    "rating": 8.8,
+    "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea.",
+    "duration": 148,
+    "genres": ["Action", "Sci-Fi"]
+  },
+  {
+    "id": "3",
+    "title": "Baaghi 4",
+    "poster_url": "assets/baaghi.webp ",
+    "rating": 7.8,
+    "description": "Baaghi 4 tries to infuse the franchise with more romance and emotion, but the story feels predictable and could have benefitted from tighter suspense. While the action is over-the-top to the point of unintentional comedy, the film remains entertaining in parts. Tiger's performance, Harnaaz's promising debut, and strong music keep it afloat. It's not a knockout punch, but it's not a letdown either.",
+    "duration": 140,
+    "genres": ["Action", "Thrill"]
+  },
+  {
+    "id": "4",
+    "title": "Gangs of Wasseypur",
+    "poster_url": "assets/gang.jpg" ,
+    "rating": 8.8,
+    "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea.",
+    "duration": 148,
+    "genres": ["Action", "Thrill"]
+  },
+  {
+    "id": "5",
+    "title": "Saiyaara",
+    "poster_url":"assets/saiyaara.jpg",
+    "rating": 8.8,
+    "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea.",
+    "duration": 148,
+    "genres": ["Action"]
+  },
+  {
+    "id": "6",
+    "title": "Housefull 5",
+    "poster_url":"assets/housefull.jpg",
+    "rating": 8.8,
+    "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea.",
+    "duration": 148,
+    "genres": ["Action", "Sci-Fi"]
+  }
+]
